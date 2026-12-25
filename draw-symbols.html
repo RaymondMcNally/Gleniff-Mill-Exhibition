@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Make it buildable · Gleniff Mill</title>
+<meta name="description" content="A game: an introduction to drawing symbols, dimensions and hand lettering for first-year architecture students. They tap the symbols on a small plan, read door swings, stair arrows, levels and north points, answer a builder who keeps ringing with questions, and mark hand lettering. ATU Sligo, Department of Architecture.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/drawing.css">
+<style>
+.klist{display:grid;gap:6px;width:100%}.klist button{text-align:left;font:600 .98rem/1.3 var(--display);padding:10px 12px}
+#r2o button{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:center}
+#r2o button svg{width:92px;height:46px;background:var(--paper)}#r2o button span{grid-column:2}#r2o button span:first-child{grid-column:1/-1}
+#r2o button:disabled svg{opacity:.75}
+@keyframes pin{50%{r:24;stroke-opacity:.35}}.pin{animation:pin 1.6s ease-in-out infinite}
+</style>
+<script src="js/access.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Gleniff Mill <span>Drawing</span></a>
+    <nav aria-label="Pages">
+      <a href="index.html">Start here</a><a href="contours.html">Contours</a><a href="sun.html">Sun &amp; climate</a><a href="kit.html">Model kit</a><a href="model.html">Your model</a><a href="drawing.html" class="nav-current" aria-current="page">Drawing</a><a href="advanced.html">Advanced</a>
+    </nav>
+  </div>
+</header>
+
+<main class="draw">
+<div class="gbar"><div class="wrap"><div class="gname"><a href="drawing.html">Drawing toolkit</a> <span>Symbols</span></div>
+<nav aria-label="On this page"><a href="#r1">Round 1</a><a href="#r2">Round 2</a><a href="#r3">Round 3</a><a href="#paper">On paper</a><b id="ptsTop">0/20</b></nav></div><div id="yl"></div></div>
+<div class="wrap" id="over">
+<div class="cg-head"><div><p class="eyebrow">Hand drawing, first year</p><h1>Make it <em>buildable</em>.</h1>
+<p class="lede">A plan can be beautifully drawn and still useless on site. Symbols, dimensions and lettering answer the questions a builder would otherwise have to ring you about.</p></div>
+<div class="score" aria-live="polite"><div><span class="lbl">Points</span><b id="pts">0/20</b></div><div><span class="lbl">Grade</span><b id="gr">2H</b></div><div><span class="lbl">Calls left</span><b id="sv">–</b></div></div></div>
+<div class="stages"><a href="#r1"><span class="n">Round 1</span><b>Read the signs</b><small>six symbols</small></a><a href="#r2"><span class="n">Round 2</span><b>The builder rings</b><small>eight calls</small></a><a href="#r3"><span class="n">Round 3</span><b>Lettering</b><small>six labels</small></a><a href="#paper"><span class="n">Then</span><b>On paper</b><small>fifteen minutes, in pairs</small></a></div>
+<div class="board">
+<div class="sheet"><div class="phead"><span class="lbl" id="oh">A complete plan</span><span class="lbl" id="ow">Tap a symbol to see it</span></div>
+<div id="os"></div><p class="why" id="oy"></p></div>
+<aside class="tray"><span class="lbl">Seven things every plan needs</span><div class="klist" id="ob"></div></aside>
+</div></div>
+
+<section id="r1"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 1</div><div><h2>Read the signs</h2><p>Each symbol answers one question without using words. Say what it is telling you.</p></div></div>
+<div class="board" id="r1b"><div class="sheet"><div class="phead"><span class="lbl" id="r1h"></span><span class="lbl" id="r1w"></span></div><div id="r1s"></div><div id="r1c"></div></div><aside class="tray" id="r1t" aria-live="polite"></aside></div>
+</div></section>
+<section id="r2"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 2</div><div><h2>The builder rings</h2><p>Somebody issued this plan too early, and the builder keeps ringing. Answer each call by putting the right mark on the drawing, until he stops.</p></div></div>
+<div class="board" id="r2b"><div class="sheet"><div class="phead"><span class="lbl" id="r2h"></span><span class="lbl" id="r2w"></span></div><div id="r2s"></div><div id="r2c"></div></div><aside class="tray" id="r2t" aria-live="polite"></aside></div>
+</div></section>
+<section id="r3"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 3</div><div><h2>Lettering</h2><p>Good hand lettering has even height, even slope and even spacing. Mark each label the way a tutor would, by naming the one thing that is wrong, if anything is.</p></div></div>
+<div class="board" id="r3b"><div class="sheet"><div class="phead"><span class="lbl" id="r3h"></span><span class="lbl" id="r3w"></span></div><div id="r3s"></div><div id="r3c"></div></div><aside class="tray" id="r3t" aria-live="polite"></aside></div>
+</div></section>
+
+<section id="paper"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">On paper</div><div><h2>Now letter your own sheet</h2><p>Fifteen minutes, in pairs, with a sharp HB, a 2H and the plan you are working on.</p></div></div>
+<ol class="steps"><li><p>Rule two pairs of guidelines in 2H, one pair 5 mm apart and one pair 3 mm apart. Letter the title of your drawing in the first and your name in the second. Take your time over the gaps.</p></li><li><p>Prop the sheet up and step back 2 m. Your partner reads it aloud. Any letter they stumble on gets drawn ten times in the margin of a scrap sheet.</p></li><li><p>Your partner is now the builder. They have three minutes to ask questions about your plan. You may answer only by pointing at something already drawn.</p></li><li><p>Every question the drawing could not answer is a missing symbol. Add it, then swap over. The plan with the fewest questions wins.</p></li></ol>
+<div class="callout"><h3>Rules of thumb</h3><p>Write so it reads from the bottom of the sheet or from the right-hand side, never upside down. Keep dimensions outside the drawing, and close the string every time by adding it up. Use capitals for titles. Letter last, so your hand is not dragging across wet or soft lines, and rest it on a clean piece of paper.</p></div>
+<div class="done-panel"><div id="grade">2H</div><div><h3>Your line so far</h3><p id="gt"></p><p id="cm" aria-live="polite"></p></div><div class="btns"><button id="copy" class="btn">Copy my result</button><button id="again" class="btn alt">Start over</button></div></div>
+</div></section>
+</main>
+
+<footer>
+  <div class="wrap"><span>ATU Sligo · Department of Architecture · Visual Literacy, Year 1</span><span class="credit">Created by R McNally</span><a href="drawing.html">All drawing games →</a></div>
+</footer>
+
+<script src="js/draw-core.js"></script>
+<script src="js/draw-symbols.js"></script>
+</body>
+</html>

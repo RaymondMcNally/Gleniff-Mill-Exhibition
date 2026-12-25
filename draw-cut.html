@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cut it open · Gleniff Mill</title>
+<meta name="description" content="A game: an introduction to plan, section and elevation for first-year architecture students. They slide a cut through a small building, place a cut line to match a section, choose the drawing that belongs to a plan and line up openings by projection. ATU Sligo, Department of Architecture.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/drawing.css">
+<style>
+.duo{display:grid;grid-template-columns:1fr 1fr}
+.q{padding:12px 12px 0;border-top:1px solid var(--rule);font-weight:600;font-size:1.02rem;line-height:1.35}
+.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:12px}
+.picks button{padding:8px;text-align:left;display:block}.picks button b{font:500 .9rem var(--mono)}
+.picks button svg{display:block;width:100%;height:auto}
+.picks .yes:disabled{border-color:var(--ok);box-shadow:0 0 0 2px var(--ok);color:var(--ok)}
+.picks .no:disabled{border-color:var(--cut);box-shadow:0 0 0 2px var(--cut);color:var(--cut)}
+@media(max-width:620px){.picks{grid-template-columns:minmax(0,1fr)}.picks button{display:grid;grid-template-columns:24px minmax(0,1fr)}.picks button svg{max-height:150px}}
+</style>
+<script src="js/access.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Gleniff Mill <span>Drawing</span></a>
+    <nav aria-label="Pages">
+      <a href="index.html">Start here</a><a href="contours.html">Contours</a><a href="sun.html">Sun &amp; climate</a><a href="kit.html">Model kit</a><a href="model.html">Your model</a><a href="drawing.html" class="nav-current" aria-current="page">Drawing</a><a href="advanced.html">Advanced</a>
+    </nav>
+  </div>
+</header>
+
+<main class="draw">
+<div class="gbar"><div class="wrap"><div class="gname"><a href="drawing.html">Drawing toolkit</a> <span>Plan and section</span></div>
+<nav aria-label="On this page"><a href="#r1">Round 1</a><a href="#r2">Round 2</a><a href="#r3">Round 3</a><a href="#paper">On paper</a><b id="ptsTop">0/20</b></nav></div><div id="yl"></div></div>
+<div class="wrap" id="over">
+<div class="cg-head"><div><p class="eyebrow">Hand drawing, first year</p><h1>Cut it <em>open</em>.</h1>
+<p class="lede">No single drawing shows a whole building. You slice it, look straight at the slice and draw what you see, then do it again from another direction. The skill is making all the slices agree.</p></div>
+<div class="score" aria-live="polite"><div><span class="lbl">Points</span><b id="pts">0/20</b></div><div><span class="lbl">Grade</span><b id="gr">2H</b></div><div><span class="lbl">Cuts found</span><b id="sv">–</b></div></div></div>
+<div class="stages"><a href="#r1"><span class="n">Round 1</span><b>Place the cut</b><small>six sections</small></a><a href="#r2"><span class="n">Round 2</span><b>Which one belongs?</b><small>six plans</small></a><a href="#r3"><span class="n">Round 3</span><b>Line them up</b><small>four openings, two points each</small></a><a href="#paper"><span class="n">Then</span><b>On paper</b><small>fifteen minutes, in pairs</small></a></div>
+<div class="board">
+<div class="sheet"><div class="phead"><span class="lbl" id="oh">Sliced</span><span class="lbl" id="ow">Section and plan</span></div>
+<div class="duo"><div id="oa"></div><div id="os2"></div></div><div class="ctl"><label for="or">Move the cut</label><input type="range" id="or" min=".3" max="9.7" step=".05" value="1.9"></div><p class="why" id="oy"></p></div>
+<aside class="tray"><span class="lbl">Three drawings, one building</span><ul class="key"><li><svg viewBox="0 0 250 62" aria-hidden="true"><path d="M60 8H190V54H60Z M68 16V46H182V16Z" fill="var(--w2b)" fill-rule="evenodd"/><path d="M95 45h30v10H95z" fill="var(--stage)"/><path d="M95 46h30M95 50h30M95 54h30" stroke="var(--whb)" stroke-width="1"/><path d="M182 24h9v14h-9z" fill="var(--stage)"/></svg><b>Plan</b><p>A level cut about 1.2 m above the floor. You look down on what is left.</p></li><li><svg viewBox="0 0 250 62" aria-hidden="true"><path d="M60 58V26L125 4L190 26V58H182V31L125 12L68 31V58Z" fill="var(--w2b)"/><path d="M50 58H200" stroke="var(--w2b)" stroke-width="3"/><path d="M112 58V38h16v20" stroke="var(--whb)" stroke-width="1.6" fill="none"/></svg><b>Section</b><p>An upright cut. You look straight ahead at what was sliced and what stands behind it.</p></li><li><svg viewBox="0 0 250 62" aria-hidden="true"><path d="M60 58V26H190V58M60 26L72 6H178L190 26M85 36h22v12H85zM140 36h16v22" stroke="var(--whb)" stroke-width="1.8" fill="none"/><path d="M50 58H200" stroke="var(--w2b)" stroke-width="3"/></svg><b>Elevation</b><p>No cut. One face seen square on, with nothing getting smaller in the distance.</p></li></ul></aside>
+</div></div>
+
+<section id="r1"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 1</div><div><h2>Place the cut</h2><p>You are given a section. Work out where on the plan the building was sliced to make it, and slide the red line there.</p></div></div>
+<div class="board" id="r1b"><div class="sheet"><div class="phead"><span class="lbl" id="r1h"></span><span class="lbl" id="r1w"></span></div><div id="r1s"></div><div id="r1c"></div></div><aside class="tray" id="r1t" aria-live="polite"></aside></div>
+</div></section>
+<section id="r2"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 2</div><div><h2>Which one belongs?</h2><p>Three drawings, but only one belongs to the plan. Watch which way you are looking. The usual mistake is a perfect drawing, back to front.</p></div></div>
+<div class="board" id="r2b"><div class="sheet"><div class="phead"><span class="lbl" id="r2h"></span><span class="lbl" id="r2w"></span></div><div id="r2s"></div><div id="r2c"></div></div><aside class="tray" id="r2t" aria-live="polite"></aside></div>
+</div></section>
+<section id="r3"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 3</div><div><h2>Line them up</h2><p>The south elevation has lost its openings. Put each one back by projection: widths come up from the plan, heights come across from the section.</p></div></div>
+<div class="board" id="r3b"><div class="sheet"><div class="phead"><span class="lbl" id="r3h"></span><span class="lbl" id="r3w"></span></div><div id="r3s"></div><div id="r3c"></div></div><aside class="tray" id="r3t" aria-live="polite"></aside></div>
+</div></section>
+
+<section id="paper"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">On paper</div><div><h2>Now slice the room</h2><p>Fifteen minutes, in pairs, on A3. No measuring: pace it out and keep the proportions.</p></div></div>
+<ol class="steps"><li><p>Sketch a quick plan of the room you are in, with its doors, windows and furniture. Make two copies, one each.</p></li><li><p>Working alone, choose a line through the room and draw the section it gives. Do not mark the line on your plan.</p></li><li><p>Swap sections. Mark on your own plan where you think your partner cut, with arrows showing which way they looked.</p></li><li><p>Compare. The right line scores a point for each of you, and so does the right direction. If the reader got it wrong, find the part of the section that misled them.</p></li></ol>
+<div class="callout"><h3>Where to cut</h3><p>Cut where the section has the most to say: through a door, a window, a stair, a change of height. Never cut along a wall or down the middle of a column. Mark the line on the plan with arrows and a letter at each end, and draw everything the cut touches in your heaviest line.</p></div>
+<div class="done-panel"><div id="grade">2H</div><div><h3>Your line so far</h3><p id="gt"></p><p id="cm" aria-live="polite"></p></div><div class="btns"><button id="copy" class="btn">Copy my result</button><button id="again" class="btn alt">Start over</button></div></div>
+</div></section>
+</main>
+
+<footer>
+  <div class="wrap"><span>ATU Sligo · Department of Architecture · Visual Literacy, Year 1</span><span class="credit">Created by R McNally</span><a href="drawing.html">All drawing games →</a></div>
+</footer>
+
+<script src="js/draw-core.js"></script>
+<script src="js/draw-cut.js"></script>
+</body>
+</html>

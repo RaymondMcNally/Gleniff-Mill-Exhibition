@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Trust your eye · Gleniff Mill</title>
+<meta name="description" content="A game: an introduction to sketching in proportion and perspective for first-year architecture students. They change the eye level of a street, match proportions by eye with a pencil held up, find the eye level and vanishing point in sketches, and add a block that belongs in the drawing. ATU Sligo, Department of Architecture.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/drawing.css">
+<script src="js/access.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Gleniff Mill <span>Drawing</span></a>
+    <nav aria-label="Pages">
+      <a href="index.html">Start here</a><a href="contours.html">Contours</a><a href="sun.html">Sun &amp; climate</a><a href="kit.html">Model kit</a><a href="model.html">Your model</a><a href="drawing.html" class="nav-current" aria-current="page">Drawing</a><a href="advanced.html">Advanced</a>
+    </nav>
+  </div>
+</header>
+
+<main class="draw">
+<div class="gbar"><div class="wrap"><div class="gname"><a href="drawing.html">Drawing toolkit</a> <span>Proportion</span></div>
+<nav aria-label="On this page"><a href="#r1">Round 1</a><a href="#r2">Round 2</a><a href="#r3">Round 3</a><a href="#paper">On paper</a><b id="ptsTop">0/20</b></nav></div><div id="yl"></div></div>
+<div class="wrap" id="over">
+<div class="cg-head"><div><p class="eyebrow">Hand drawing, first year</p><h1>Trust your <em>eye</em>.</h1>
+<p class="lede">Sketching is mostly looking. Get the big proportions and the eye level right in the first minute, and even a rough drawing will look like the place.</p></div>
+<div class="score" aria-live="polite"><div><span class="lbl">Points</span><b id="pts">0/20</b></div><div><span class="lbl">Grade</span><b id="gr">2H</b></div><div><span class="lbl">Eye error</span><b id="sv">–</b></div></div></div>
+<div class="stages"><a href="#r1"><span class="n">Round 1</span><b>Judge the proportion</b><small>six shapes</small></a><a href="#r2"><span class="n">Round 2</span><b>Find the eye level</b><small>six sketches</small></a><a href="#r3"><span class="n">Round 3</span><b>Make it belong</b><small>four blocks, two points each</small></a><a href="#paper"><span class="n">Then</span><b>On paper</b><small>twenty minutes, on your feet</small></a></div>
+<div class="board">
+<div class="sheet"><div class="phead"><span class="lbl" id="oh">The same street</span><span class="lbl" id="ow">Eye level 1.6 m</span></div>
+<div id="os"></div><div class="ctl"><label for="or">Raise your eye</label><input type="range" id="or" min=".6" max="4.4" step=".1" value="1.6"></div><p class="why" id="oy"></p></div>
+<aside class="tray"><span class="lbl">Four habits</span><ul class="key"><li><svg viewBox="0 0 250 58" aria-hidden="true"><rect x="40" y="25" width="70" height="8" fill="var(--cut)"/><path d="M110 25l14 4l-14 4z" fill="var(--board)"/><path d="M119 27.600l5 1.400l-5 1.400z" fill="var(--ink)"/><path d="M84 18v22" stroke="var(--cut)" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M160 54V6H182V54Z M150 54h42" stroke="var(--whb)" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg><b>Measure with your pencil</b><p>Arm straight, one eye shut. Slide your thumb to mark the width, then see how many times it goes into the height.</p></li><li><svg viewBox="0 0 250 58" aria-hidden="true"><path d="M20 29H230" stroke="var(--cut)" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M60 54V17H88V54M150 54V25H164V54" stroke="var(--whb)" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg><b>Find the eye level first</b><p>It is the height of your own eyes, straight ahead. Draw it lightly right across the sheet.</p></li><li><svg viewBox="0 0 250 58" aria-hidden="true"><path d="M30 6L125 29L30 52M220 6L125 29L220 52" stroke="var(--whb)" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="125" cy="29" r="5" fill="var(--cut)"/></svg><b>Follow the edges</b><p>Level edges that run away from you head for a point on the eye level.</p></li><li><svg viewBox="0 0 250 58" aria-hidden="true"><path d="M70 52V10H180V52ZM70 24H180" stroke="var(--whb)" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M96 52V34h14V52M130 32h26v10h-26z" stroke="var(--wh)" stroke-width="1.2" fill="none"/></svg><b>Big shapes before detail</b><p>Get the whole outline right before you draw a single window.</p></li></ul></aside>
+</div></div>
+
+<section id="r1"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 1</div><div><h2>Judge the proportion</h2><p>Copy each shape at a smaller size by setting its width. Trust your eye first. Hold up the pencil if you need it, which costs nothing. Within 6% scores.</p></div></div>
+<div class="board" id="r1b"><div class="sheet"><div class="phead"><span class="lbl" id="r1h"></span><span class="lbl" id="r1w"></span></div><div id="r1s"></div><div id="r1c"></div></div><aside class="tray" id="r1t" aria-live="polite"></aside></div>
+</div></section>
+<section id="r2"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 2</div><div><h2>Find the eye level</h2><p>Somebody drew these and rubbed out the setting-out. Find the eye level, or the point on it where the receding edges meet.</p></div></div>
+<div class="board" id="r2b"><div class="sheet"><div class="phead"><span class="lbl" id="r2h"></span><span class="lbl" id="r2w"></span></div><div id="r2s"></div><div id="r2c"></div></div><aside class="tray" id="r2t" aria-live="polite"></aside></div>
+</div></section>
+<section id="r3"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 3</div><div><h2>Make it belong</h2><p>A new block is being added to each sketch in red. It will only sit in the picture if its edges run to the same two points as the building’s.</p></div></div>
+<div class="board" id="r3b"><div class="sheet"><div class="phead"><span class="lbl" id="r3h"></span><span class="lbl" id="r3w"></span></div><div id="r3s"></div><div id="r3c"></div></div><aside class="tray" id="r3t" aria-live="polite"></aside></div>
+</div></section>
+
+<section id="paper"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">On paper</div><div><h2>Now go and look</h2><p>Twenty minutes, in pairs, standing up, with an HB and a hardback sketchbook.</p></div></div>
+<ol class="steps"><li><p>Pick a doorway at the end of a corridor. With your arm straight, use your pencil to find how many door widths fit into its height. Draw the door at any size with that proportion.</p></li><li><p>Hold your sketchbook flat at eye height, so you see only its edge. Whatever it lines up with on the far wall is your eye level. Draw that line across the page.</p></li><li><p>Follow the skirting, the ceiling and the door heads back to a point on that line. Draw the corridor from it, big shapes only, in five minutes.</p></li><li><p>Your partner stands in the corridor, about your own height. Draw them in, with their eyes on your eye level. If they look like a giant or a child, find out why, then swap.</p></li></ol>
+<div class="callout"><h3>When a sketch looks wrong</h3><p>Stop adding detail. Check three things in this order: is the overall width right for the height, are your uprights upright, and do the edges run to the eye level you drew? It is nearly always the first one. Leave the wrong line on the page and draw the better one beside it, so you can see what changed.</p></div>
+<div class="done-panel"><div id="grade">2H</div><div><h3>Your line so far</h3><p id="gt"></p><p id="cm" aria-live="polite"></p></div><div class="btns"><button id="copy" class="btn">Copy my result</button><button id="again" class="btn alt">Start over</button></div></div>
+</div></section>
+</main>
+
+<footer>
+  <div class="wrap"><span>ATU Sligo · Department of Architecture · Visual Literacy, Year 1</span><span class="credit">Created by R McNally</span><a href="drawing.html">All drawing games →</a></div>
+</footer>
+
+<script src="js/draw-core.js"></script>
+<script src="js/draw-eye.js"></script>
+</body>
+</html>

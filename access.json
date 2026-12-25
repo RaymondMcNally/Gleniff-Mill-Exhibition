@@ -173,6 +173,86 @@
    "parent": "advanced"
   },
   {
+   "id": "drawing",
+   "group": "Drawing toolkit",
+   "label": "Drawing toolkit (menu page)",
+   "pages": [
+    "drawing.html"
+   ],
+   "on": true,
+   "from": "",
+   "note": "",
+   "menu": {
+    "label": "Drawing",
+    "after": [
+     "design.html",
+     "concept.html",
+     "model.html"
+    ]
+   },
+   "groupNote": "The five hand-drawing games. Switch the menu page off to hide the whole toolkit and its menu link, or switch off one game to take it out of the list."
+  },
+  {
+   "id": "draw-weight",
+   "group": "Drawing toolkit",
+   "label": "Weigh the line · line weight",
+   "pages": [
+    "draw-weight.html"
+   ],
+   "on": true,
+   "from": "",
+   "note": "",
+   "parent": "drawing"
+  },
+  {
+   "id": "draw-scale",
+   "group": "Drawing toolkit",
+   "label": "Read the rule · scale and measuring",
+   "pages": [
+    "draw-scale.html"
+   ],
+   "on": true,
+   "from": "",
+   "note": "",
+   "parent": "drawing"
+  },
+  {
+   "id": "draw-cut",
+   "group": "Drawing toolkit",
+   "label": "Cut it open · plan, section and elevation",
+   "pages": [
+    "draw-cut.html"
+   ],
+   "on": true,
+   "from": "",
+   "note": "",
+   "parent": "drawing"
+  },
+  {
+   "id": "draw-symbols",
+   "group": "Drawing toolkit",
+   "label": "Make it buildable · symbols, dimensions and lettering",
+   "pages": [
+    "draw-symbols.html"
+   ],
+   "on": true,
+   "from": "",
+   "note": "",
+   "parent": "drawing"
+  },
+  {
+   "id": "draw-eye",
+   "group": "Drawing toolkit",
+   "label": "Trust your eye · sketching in proportion",
+   "pages": [
+    "draw-eye.html"
+   ],
+   "on": true,
+   "from": "",
+   "note": "",
+   "parent": "drawing"
+  },
+  {
    "id": "trees",
    "group": "Site layers",
    "label": "Trees on the site · Model kit page (tree plan, 1:500 and 1:200 templates, downloads)",
@@ -349,7 +429,13 @@
     "fmt-card",
     "fmt-card-layers",
     "fmt-hand",
-    "scale-200"
+    "scale-200",
+    "drawing",
+    "draw-weight",
+    "draw-scale",
+    "draw-cut",
+    "draw-symbols",
+    "draw-eye"
    ]
   },
   {
@@ -376,7 +462,13 @@
     "scale-500",
     "heliodon",
     "concept",
-    "design"
+    "design",
+    "drawing",
+    "draw-weight",
+    "draw-scale",
+    "draw-cut",
+    "draw-symbols",
+    "draw-eye"
    ]
   },
   {
@@ -411,7 +503,13 @@
     "design-developed",
     "design-portfolio",
     "trees",
-    "model-trees"
+    "model-trees",
+    "drawing",
+    "draw-weight",
+    "draw-scale",
+    "draw-cut",
+    "draw-symbols",
+    "draw-eye"
    ]
   }
  ]

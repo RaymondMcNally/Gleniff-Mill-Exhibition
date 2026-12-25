@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Weigh the line · Gleniff Mill</title>
+<meta name="description" content="A game: an introduction to line weight for first-year architecture students. They race to find a doorway, choose 2H, H, HB or 2B for each line of a small chapel, and mark faulty drawings. ATU Sligo, Department of Architecture.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/drawing.css">
+<style>
+#cmp{position:relative;touch-action:pan-y;cursor:ew-resize;user-select:none}
+#cmp .b{position:absolute;inset:0;background:var(--paper)}
+#cmp i{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--cut);pointer-events:none}
+#cmp i::after{content:"";position:absolute;top:50%;left:50%;width:26px;height:26px;margin:-13px;border-radius:50%;background:var(--cut);box-shadow:0 0 0 3px var(--paper)}
+#cr{display:block;width:calc(100% - 24px);height:36px;margin:4px 12px;accent-color:var(--cut)}
+#pens{list-style:none;margin:0;padding:0;display:grid;gap:16px;width:100%}
+#pens svg{display:block;width:100%;height:auto;background:var(--paper);border:1px solid var(--rule);padding:6px 8px;margin-bottom:7px}
+#pens b{font:500 .95rem var(--mono)}#pens b span{font:600 1rem var(--display);margin-left:4px}
+#rs svg{touch-action:manipulation}#rs.on svg{cursor:crosshair}
+#clock{font:800 4rem/1 var(--display);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.bars{display:grid;gap:12px;width:100%;font:500 .84rem var(--mono)}
+.bars div>div{height:16px;background:var(--wflat);min-width:3px;margin-top:4px}
+.bars .w>div{background:var(--cut)}
+#pick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;width:100%}
+#pick button{display:grid;justify-items:center;gap:4px;padding:8px 2px;font-size:1rem}
+#pick button[aria-pressed=true]{border-color:var(--engrave);box-shadow:0 0 0 2px var(--engrave)}
+#pick svg,#parts svg{width:40px;height:11px}
+#parts{list-style:none;margin:0;padding:0;width:100%;border-top:1px solid var(--rule)}
+#parts li{border-bottom:1px solid var(--rule)}
+#parts button{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto 38px;gap:8px;align-items:center;text-align:left;background:none;border:0;border-radius:0;padding:6px 2px;font:600 .94rem/1.25 var(--display);min-height:44px}
+#parts small{font:500 .8rem var(--mono);text-align:right;color:var(--muted);white-space:nowrap}
+#parts .ok{color:var(--ok)}#parts .bad{color:var(--cut)}
+#parts p{padding:0 2px 10px;color:var(--cut)}
+#parts button.hot,#parts button:hover{background:color-mix(in srgb,var(--engrave) 12%,transparent)}
+#s2 .hit{stroke:transparent;stroke-width:15;fill:none;cursor:pointer}
+#s2 .hit:hover,#s2 .hit.hot{stroke:var(--engrave);stroke-opacity:.28}
+#m2:empty{display:none}#m2{color:var(--ink)}
+#opts{display:grid;gap:8px;width:100%}
+#opts button{text-align:left;font:600 .96rem/1.3 var(--display);padding:10px 12px}
+#opts button:disabled{color:var(--muted)}
+#opts .yes:disabled{border-color:var(--ok);box-shadow:inset 4px 0 0 var(--ok);color:var(--ink)}
+#opts .no:disabled{border-color:var(--cut);text-decoration:line-through}
+#w3{display:grid;gap:12px;justify-items:start}
+#w3 b{color:var(--ok)}#w3 .tip b{color:var(--cut)}
+#r3 .sheet svg{max-width:620px;margin:0 auto}
+</style>
+<script src="js/access.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Gleniff Mill <span>Drawing</span></a>
+    <nav aria-label="Pages">
+      <a href="index.html">Start here</a><a href="contours.html">Contours</a><a href="sun.html">Sun &amp; climate</a><a href="kit.html">Model kit</a><a href="model.html">Your model</a><a href="drawing.html" class="nav-current" aria-current="page">Drawing</a><a href="advanced.html">Advanced</a>
+    </nav>
+  </div>
+</header>
+
+<main class="draw">
+<div class="gbar"><div class="wrap"><div class="gname"><a href="drawing.html">Drawing toolkit</a> <span>Line weight</span></div>
+<nav aria-label="On this page"><a href="#r1">Round 1</a><a href="#r2">Round 2</a><a href="#r3">Round 3</a><a href="#paper">On paper</a><b id="ptsTop">0/20</b></nav></div><div id="yl"></div></div>
+<div class="wrap" id="over">
+<div class="cg-head"><div><p class="eyebrow">Hand drawing, first year</p><h1>Weigh the <em>line</em>.</h1>
+<p class="lede">You will not be standing beside your drawing to explain it. Line weight tells the reader what is cut, what is an edge and what is only setting out, before they read a single note.</p></div>
+<div class="score" aria-live="polite"><div><span class="lbl">Points</span><b id="pts">0/20</b></div><div><span class="lbl">Grade</span><b id="gr">2H</b></div><div><span class="lbl">Time saved</span><b id="sv">–</b></div></div></div>
+<div class="stages"><a href="#r1"><span class="n">Round 1</span><b>Find the way in</b><small>six plans, one clock</small></a><a href="#r2"><span class="n">Round 2</span><b>Pick up the right pencil</b><small>nine parts, four grades</small></a><a href="#r3"><span class="n">Round 3</span><b>Red pencil</b><small>mark five sheets</small></a><a href="#paper"><span class="n">Then</span><b>On paper</b><small>ten minutes, in pairs</small></a></div>
+<div class="board">
+<div class="sheet"><div class="phead"><span class="lbl">One weight</span><span class="lbl">Four weights</span></div>
+<div id="cmp"><div id="ca"></div><div class="b" id="cb"></div><i id="cd"></i></div>
+<input type="range" id="cr" min="0" max="100" value="52" aria-label="Drag to compare one weight with four">
+<p class="why">Drag the red line. Both halves hold exactly the same lines. On the left they all shout at once; on the right the walls you sliced through speak first and the setting-out lines whisper.</p></div>
+<aside class="tray"><span class="lbl">Four pencils, four messages</span><ul id="pens"></ul></aside>
+</div></div>
+
+<section id="r1"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 1</div><div><h2>Find the way in</h2><p>Six plans, each with one doorway through the outside wall. A window has a line of glass across it; a doorway does not. Tap the doorway as fast as you can. A doorway found on your first tap scores a point.</p></div></div>
+<div class="board"><div class="sheet"><div class="phead"><span class="lbl" id="rh">Example</span><span class="lbl" id="rw">one weight</span></div><div id="rs"></div></div><aside class="tray" id="rside"></aside></div>
+</div></section>
+
+<section id="r2"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 2</div><div><h2>Pick up the right pencil</h2><p>A 45° plan on the left, its axonometric on the right, and somebody drew the lot in one weight. Choose a pencil, then tap a line on the sheet or its name in the list.</p></div></div>
+<div class="board"><div class="sheet"><div class="phead"><span class="lbl">Practice chapel</span><span class="lbl">Plan and axonometric</span></div><div id="s2"></div></div>
+<aside class="tray"><span class="lbl">Pencil</span><div id="pick" role="group" aria-label="Pencil"></div><ul id="parts"></ul><button id="chk" class="btn">Check my drawing</button><p id="m2" aria-live="polite"></p></aside></div>
+</div></section>
+
+<section id="r3"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 3</div><div><h2>Red pencil</h2><p>You are the tutor now. Five sheets of the same sliced chapel come across your desk. Say what is wrong with each one, if anything is.</p></div></div>
+<div class="board"><div class="sheet"><div class="phead"><span class="lbl" id="h3">Sheet 1 of 5</span><span class="lbl">Cut 1.3 m above the floor</span></div><div id="s3"></div></div><aside class="tray" id="q3" aria-live="polite"></aside></div>
+</div></section>
+
+<section id="paper"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">On paper</div><div><h2>Now with real pencils</h2><p>Ten minutes, in pairs, on an offcut of cartridge paper. A screen can show you weight. Only your hand can make it.</p></div></div>
+<ol class="steps">
+<li><p>Rule four lines, each 100 mm long, with a 2H, an H, an HB and a 2B. Mix up the order and do not label them.</p></li>
+<li><p>Swap sheets. Your partner holds yours at arm's length and names the four grades from light to dark.</p></li>
+<li><p>All four right scores a point for the line-maker and a point for the reader. If two lines look alike, draw that pair again.</p></li>
+<li><p>Now squint at your own A2 sheet. The cut walls in the plan should be the last thing to disappear.</p></li>
+</ol>
+<div class="callout"><h3>Making a line heavier</h3><p>Change to a softer pencil and go over the line a second time. Pressing harder on a hard pencil cuts a groove in the paper that will not rub out. Pull the pencil, turn it slowly as it moves so the point wears evenly, and work from light to dark.</p></div>
+<div class="done-panel"><div id="grade">2H</div><div><h3>Your line so far</h3><p id="gt"></p><p id="cm" aria-live="polite"></p></div><div class="btns"><button id="copy" class="btn">Copy my result</button><button id="again" class="btn alt">Start over</button></div></div>
+</div></section>
+</main>
+
+<footer>
+  <div class="wrap"><span>ATU Sligo · Department of Architecture · Visual Literacy, Year 1</span><span class="credit">Created by R McNally</span><a href="drawing.html">All drawing games →</a></div>
+</footer>
+
+<script src="js/draw-weight.js"></script>
+</body>
+</html>

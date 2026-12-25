@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Drawing toolkit · Gleniff Mill</title>
+<meta name="description" content="Five games that teach first-year architecture students to draw by hand: line weight, scale, plan and section, symbols and lettering, and sketching in proportion. ATU Sligo, Department of Architecture.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/drawing.css">
+<style>
+.top{position:sticky}
+.games{display:grid;gap:12px}
+.game{display:grid;grid-template-columns:200px minmax(0,1fr) 190px;gap:24px;align-items:center;border:1px solid var(--rule);background:var(--paper);color:var(--ink);text-decoration:none;padding-right:20px}
+.game:hover{border-color:var(--ink)}
+.game svg{display:block;width:100%;height:100%;align-self:stretch;background:var(--stage);padding:8px}
+.hero .eyebrow{margin-bottom:10px}
+.game .tx{display:grid;gap:4px;padding-block:14px}
+.game strong{font-size:1.35rem;line-height:1.15;letter-spacing:-.01em}
+.game .tx>span:last-child{color:var(--muted);max-width:56ch}
+.game .side{display:grid;gap:4px}
+.game .side b{font:500 1.05rem var(--mono);font-variant-numeric:tabular-nums}
+.game .side small{font-size:.84rem;color:var(--muted)}
+.games:not(:has(>a:not(.acc-off)))::after{content:"No drawing games are open yet. Your tutor will open them.";color:var(--muted)}
+@media(max-width:700px){.game{grid-template-columns:104px minmax(0,1fr);gap:0 14px;padding-right:14px;align-items:stretch}.game svg{grid-row:1/3}.game .tx{padding-block:12px 6px}.game .side{padding-bottom:12px}.game strong{font-size:1.15rem}}
+</style>
+<script src="js/access.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Gleniff Mill <span>Drawing</span></a>
+    <nav aria-label="Pages">
+      <a href="index.html">Start here</a><a href="contours.html">Contours</a><a href="sun.html">Sun &amp; climate</a><a href="kit.html">Model kit</a><a href="model.html">Your model</a><a href="drawing.html" class="nav-current" aria-current="page">Drawing</a><a href="advanced.html">Advanced</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <div class="eyebrow">Hand drawing, first year</div>
+      <h1>Draw it by <em>hand</em>.</h1>
+      <p class="lede">Short games, one for each skill you need before a drawing will say what you mean. Play one, then do its exercise on paper. A screen can show you how it works, but your hand has to learn it.</p>
+    </div>
+    <dl class="spec">
+      <div><dt>Each game</dt><dd>3 rounds</dd></div>
+      <div><dt>Points</dt><dd>20 a game</dd></div>
+      <div><dt>Speed</dt><dd>never scores</dd></div>
+      <div><dt>Bring</dt><dd>2H, H, HB, 2B</dd></div>
+    </dl>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="games">
+      <a class="card game" href="draw-weight.html" data-game="draw-weight"><svg viewBox="0 0 200 110" aria-hidden="true"><path d="M24 88H176" stroke="var(--w2h)" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M24 68H176" stroke="var(--wh)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M24 47H176" stroke="var(--whb)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M24 24H176" stroke="var(--w2b)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><span class="tx"><span class="lbl">Line weight</span><strong>Weigh the line</strong><span>Find the doorway against the clock, pick the right pencil for every line, then mark somebody else’s sheet.</span></span><span class="side"><b>Not started</b><small>Ten minutes on paper, in pairs</small></span></a>
+      <a class="card game" href="draw-scale.html" data-game="draw-scale"><svg viewBox="0 0 200 110" aria-hidden="true"><rect x="12" y="62" width="176" height="28" fill="var(--paper)" stroke="var(--whb)" stroke-width="2"/><g transform="translate(0,28)"><path d="M20 34v16M28 34v9M36 34v9M44 34v9M52 34v9M60 34v16M68 34v9M76 34v9M84 34v9M92 34v9M100 34v16M108 34v9M116 34v9M124 34v9M132 34v9M140 34v16M148 34v9M156 34v9M164 34v9M172 34v9M180 34v16" stroke="var(--wh)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g><path d="M20 44H116M20 36v16M116 36v16" stroke="var(--cut)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><span class="tx"><span class="lbl">Scale and measuring</span><strong>Read the rule</strong><span>Read a scale rule, draw lines to length, and find the one thing drawn at the wrong scale.</span></span><span class="side"><b>Not started</b><small>Fifteen minutes on paper, in pairs</small></span></a>
+      <a class="card game" href="draw-cut.html" data-game="draw-cut"><svg viewBox="0 0 200 110" aria-hidden="true"><path d="M30 92V38L100 14L170 38V92H158V46L100 27L42 46V92Z" fill="var(--w2b)"/><path d="M14 92H186" stroke="var(--whb)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M66 92V60H92V92M114 58H140V76H114Z" stroke="var(--wh)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M100 6V104" stroke="var(--cut)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><span class="tx"><span class="lbl">Plan, section and elevation</span><strong>Cut it open</strong><span>Slide the cut through a building, pick the drawing that belongs to it, and line up the openings by projection.</span></span><span class="side"><b>Not started</b><small>Fifteen minutes on paper, in pairs</small></span></a>
+      <a class="card game" href="draw-symbols.html" data-game="draw-symbols"><svg viewBox="0 0 200 110" aria-hidden="true"><path d="M14 62H70V74H14ZM118 62H186V74H118Z" fill="var(--w2b)"/><path d="M70 62V14" stroke="var(--whb)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M70 14A48 48 0 0 1 118 62" stroke="var(--wh)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M70 90H118M64 96l12-12M112 96l12-12" stroke="var(--cut)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M160 44V16M152 26l8-12l8 12" stroke="var(--whb)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><span class="tx"><span class="lbl">Symbols, dimensions and lettering</span><strong>Make it buildable</strong><span>The builder keeps ringing about your plan. Answer him with the right symbol, then mark the hand lettering.</span></span><span class="side"><b>Not started</b><small>Fifteen minutes on paper, in pairs</small></span></a>
+      <a class="card game" href="draw-eye.html" data-game="draw-eye"><svg viewBox="0 0 200 110" aria-hidden="true"><path d="M14 14L100 54L14 96M186 22L100 54L186 90" stroke="var(--wh)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M14 14V96M52 32V77M186 22V90M150 35V74" stroke="var(--whb)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M8 54H192" stroke="var(--cut)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="100" cy="54" r="5" fill="var(--cut)"/></svg><span class="tx"><span class="lbl">Sketching in proportion</span><strong>Trust your eye</strong><span>Match proportions by eye, find the eye level in a sketch, and add a block that sits right in the picture.</span></span><span class="side"><b>Not started</b><small>Twenty minutes on paper, on your feet</small></span></a>
+      </div>
+      <p class="small" style="margin-top:14px">Your points are kept in this browser, on this device. Nobody else sees them.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span>ATU Sligo · Department of Architecture · Visual Literacy, Year 1</span><span class="credit">Created by R McNally</span><a href="index.html">Start here →</a></div>
+</footer>
+
+<script>
+document.querySelectorAll('[data-game]').forEach(a=>{try{const d=JSON.parse(localStorage.getItem('gleniff-'+a.dataset.game));if(d.n>0||d.s.r1.length)a.querySelector('.side b').textContent=d.n+' of 20'}catch(e){}});
+</script>
+</body>
+</html>

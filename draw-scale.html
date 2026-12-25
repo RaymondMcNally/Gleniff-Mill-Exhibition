@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Read the rule · Gleniff Mill</title>
+<meta name="description" content="A game: an introduction to scale for first-year architecture students. They compare one chapel at 1:20, 1:50, 1:100 and 1:200, read a scale rule, draw lines to the right length and find the item drawn at the wrong scale. ATU Sligo, Department of Architecture.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/drawing.css">
+<script src="js/access.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Gleniff Mill <span>Drawing</span></a>
+    <nav aria-label="Pages">
+      <a href="index.html">Start here</a><a href="contours.html">Contours</a><a href="sun.html">Sun &amp; climate</a><a href="kit.html">Model kit</a><a href="model.html">Your model</a><a href="drawing.html" class="nav-current" aria-current="page">Drawing</a><a href="advanced.html">Advanced</a>
+    </nav>
+  </div>
+</header>
+
+<main class="draw">
+<div class="gbar"><div class="wrap"><div class="gname"><a href="drawing.html">Drawing toolkit</a> <span>Scale</span></div>
+<nav aria-label="On this page"><a href="#r1">Round 1</a><a href="#r2">Round 2</a><a href="#r3">Round 3</a><a href="#paper">On paper</a><b id="ptsTop">0/20</b></nav></div><div id="yl"></div></div>
+<div class="wrap" id="over">
+<div class="cg-head"><div><p class="eyebrow">Hand drawing, first year</p><h1>Read the <em>rule</em>.</h1>
+<p class="lede">A building will not fit on your desk, so every drawing shrinks it by an agreed amount. Get the scale right and anyone with a rule can take the real size back off your sheet.</p></div>
+<div class="score" aria-live="polite"><div><span class="lbl">Points</span><b id="pts">0/20</b></div><div><span class="lbl">Grade</span><b id="gr">2H</b></div><div><span class="lbl">Per reading</span><b id="sv">–</b></div></div></div>
+<div class="stages"><a href="#r1"><span class="n">Round 1</span><b>Read the rule</b><small>six readings</small></a><a href="#r2"><span class="n">Round 2</span><b>Draw it to length</b><small>six lines</small></a><a href="#r3"><span class="n">Round 3</span><b>Wrong size</b><small>four sheets</small></a><a href="#paper"><span class="n">Then</span><b>On paper</b><small>fifteen minutes, in pairs</small></a></div>
+<div class="board">
+<div class="sheet"><div class="phead"><span class="lbl" id="oh"></span><span class="lbl" id="ow">A3 sheet</span></div>
+<div id="os"></div><div class="ctl row" id="ob"><button data-s="20">1:20</button><button data-s="50">1:50</button><button data-s="100">1:100</button><button data-s="200">1:200</button></div><p class="why" id="oy"></p></div>
+<aside class="tray"><span class="lbl">One metre at four scales</span><ul class="key"><li><svg viewBox="0 0 250 24" aria-hidden="true"><path d="M4 12H204.0M4 5v14M204.0 5v14" stroke="var(--cut)" stroke-width="2.4" fill="none"/></svg><b><span>1:20</span>Details</b><p>1 m is 50 mm. How things are made and how they meet.</p></li><li><svg viewBox="0 0 250 24" aria-hidden="true"><path d="M4 12H84.0M4 5v14M84.0 5v14" stroke="var(--cut)" stroke-width="2.4" fill="none"/></svg><b><span>1:50</span>Rooms</b><p>1 m is 20 mm. Wall thickness, doors, furniture, paving.</p></li><li><svg viewBox="0 0 250 24" aria-hidden="true"><path d="M4 12H44.0M4 5v14M44.0 5v14" stroke="var(--cut)" stroke-width="2.4" fill="none"/></svg><b><span>1:100</span>Whole buildings</b><p>1 m is 10 mm. Plans, sections and elevations of the lot.</p></li><li><svg viewBox="0 0 250 24" aria-hidden="true"><path d="M4 12H24.0M4 5v14M24.0 5v14" stroke="var(--cut)" stroke-width="2.4" fill="none"/></svg><b><span>1:200</span>Building and site</b><p>1 m is 5 mm. What stands around it.</p></li></ul></aside>
+</div></div>
+
+<section id="r1"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 1</div><div><h2>Read the rule</h2><p>A wall lies along a scale rule, enlarged on screen. Check which edge you are using and where the wall starts, then say how long the real wall is.</p></div></div>
+<div class="board" id="r1b"><div class="sheet"><div class="phead"><span class="lbl" id="r1h"></span><span class="lbl" id="r1w"></span></div><div id="r1s"></div><div id="r1c"></div></div><aside class="tray" id="r1t" aria-live="polite"></aside></div>
+</div></section>
+<section id="r2"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 2</div><div><h2>Draw it to length</h2><p>Turn a real size into a length on paper: put it in millimetres, then divide by the scale. Drag the pencil until your line is right. One millimetre either way is allowed.</p></div></div>
+<div class="board" id="r2b"><div class="sheet"><div class="phead"><span class="lbl" id="r2h"></span><span class="lbl" id="r2w"></span></div><div id="r2s"></div><div id="r2c"></div></div><aside class="tray" id="r2t" aria-live="polite"></aside></div>
+</div></section>
+<section id="r3"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 3</div><div><h2>Wrong size</h2><p>Everything on each sheet should be at the same scale, but one item is not. Find it for one point. Name the scale it was drawn at for another.</p></div></div>
+<div class="board" id="r3b"><div class="sheet"><div class="phead"><span class="lbl" id="r3h"></span><span class="lbl" id="r3w"></span></div><div id="r3s"></div><div id="r3c"></div></div><aside class="tray" id="r3t" aria-live="polite"></aside></div>
+</div></section>
+
+<section id="paper"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">On paper</div><div><h2>Now measure the room</h2><p>Fifteen minutes, in pairs, with a tape, a scale rule and an offcut of cartridge paper.</p></div></div>
+<ol class="steps"><li><p>Each of you picks one wall of the room with a door or window in it. Measure the wall, the opening and the height. Write the sizes down, but keep them to yourself.</p></li><li><p>Draw the wall as an elevation at 1:50. Beside it, draw it again at 1:100. Write the scale under each one and nothing else.</p></li><li><p>Swap sheets. With only a scale rule, read the sizes back off your partner’s drawing.</p></li><li><p>Compare with the tape. Every size within 50 mm scores a point for the drawer and a point for the reader.</p></li></ol>
+<div class="callout"><h3>Using a scale rule</h3><p>Check the number at the end of the edge before every reading. Measure from the zero mark, not from the end of the rule. Mark all the points along a wall in one go, without moving the rule, so small errors do not add up. And never draw a line against a scale rule. It wears the marks away.</p></div>
+<div class="done-panel"><div id="grade">2H</div><div><h3>Your line so far</h3><p id="gt"></p><p id="cm" aria-live="polite"></p></div><div class="btns"><button id="copy" class="btn">Copy my result</button><button id="again" class="btn alt">Start over</button></div></div>
+</div></section>
+</main>
+
+<footer>
+  <div class="wrap"><span>ATU Sligo · Department of Architecture · Visual Literacy, Year 1</span><span class="credit">Created by R McNally</span><a href="drawing.html">All drawing games →</a></div>
+</footer>
+
+<script src="js/draw-core.js"></script>
+<script src="js/draw-scale.js"></script>
+</body>
+</html>
