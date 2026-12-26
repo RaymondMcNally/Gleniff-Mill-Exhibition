@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Meet the ground · Gleniff Mill</title>
+<meta name="description" content="A game: an introduction to how buildings meet the ground for first-year architecture students. They compare four ways to sit on a slope, set out step-free ramps, find the fault in wall and floor details and balance cut and fill. ATU Sligo, Department of Architecture.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/drawing.css">
+<style>
+#oc button{font-size:.86rem;padding-inline:2px;white-space:nowrap}
+</style>
+<script src="js/access.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Gleniff Mill <span>Drawing</span></a>
+    <nav aria-label="Pages">
+      <a href="index.html">Start here</a><a href="contours.html">Contours</a><a href="sun.html">Sun &amp; climate</a><a href="kit.html">Model kit</a><a href="model.html">Your model</a><a href="drawing.html" class="nav-current" aria-current="page">Drawing</a><a href="advanced.html">Advanced</a>
+    </nav>
+  </div>
+</header>
+
+<main class="draw">
+<div class="gbar"><div class="wrap"><div class="gname"><a href="drawing.html">Drawing toolkit</a> <span>Site, micro</span></div>
+<nav aria-label="On this page"><a href="#r1">Round 1</a><a href="#r2">Round 2</a><a href="#r3">Round 3</a><a href="#paper">On paper</a><b id="ptsTop">0/20</b></nav></div><div id="yl"></div></div>
+<div class="wrap" id="over">
+<div class="cg-head"><div><p class="eyebrow">Hand drawing, first year</p><h1>Meet the <em>ground</em>.</h1>
+<p class="lede">Most of what goes wrong in a building goes wrong in the last half metre. That is where the wall, the floor, the rain, the earth and your foot all arrive at the same line. Draw it big and draw it early.</p></div>
+<div class="score" aria-live="polite"><div><span class="lbl">Points</span><b id="pts">0/20</b></div><div><span class="lbl">Grade</span><b id="gr">2H</b></div><div><span class="lbl">Faults found</span><b id="sv">–</b></div></div></div>
+<div class="stages"><a href="#r1"><span class="n">Round 1</span><b>Get everyone in</b><small>six doors</small></a><a href="#r2"><span class="n">Round 2</span><b>One thing is wrong</b><small>six details</small></a><a href="#r3"><span class="n">Round 3</span><b>Balance the dig</b><small>four slopes, two points each</small></a><a href="#paper"><span class="n">Then</span><b>On paper</b><small>thirty minutes, in pairs</small></a></div>
+<div class="board">
+<div class="sheet"><div class="phead"><span class="lbl" id="oh">On a hill</span><span class="lbl" id="ow">Slope 1 in 5</span></div>
+<div id="os"></div><div class="ctl row" id="oc"><button data-j="0">Sit on it</button><button data-j="1">Dig in</button><button data-j="2">Lift it</button><button data-j="3">Step it</button></div><div class="ctl"><label for="or">Tilt the hill</label><input type="range" id="or" min="0" max=".34" step=".01" value=".2"></div><p class="why" id="oy"></p></div>
+<aside class="tray"><span class="lbl">Four things to get right</span><ul class="key"><li><svg viewBox="0 2 250 56" aria-hidden="true"><path d="M20 46H70L190 30H232V54H20Z" fill="var(--board)" fill-opacity=".35"/><path d="M20 46H70L190 30H232" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M196 30V6" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/><path d="M84 38L168 26M158 23l10 3l-8 7" stroke="var(--cut)" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Everybody gets in</b><p>One level way in, with no step at the door. A slope of 1:20 needs 20 m of length for 1 m of height.</p></li><li><svg viewBox="0 2 250 56" aria-hidden="true"><path d="M20 44L150 30V54H20Z" fill="var(--board)" fill-opacity=".35"/><path d="M20 44L150 30" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M150 6H172V54H150Z" fill="var(--w2b)"/><path d="M118 20L56 27M66 20l-10 7l11 5" stroke="var(--engrave)" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Water runs away</b><p>Paving falls away from the wall, never towards it.</p></li><li><svg viewBox="0 2 250 56" aria-hidden="true"><path d="M20 44H110V54H20Z" fill="var(--board)" fill-opacity=".35"/><path d="M20 44H110" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M110 6H134V54H110Z" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/><path d="M106 22H138" stroke="var(--cut)" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M90 22V44M86 22h8M86 44h8" stroke="var(--engrave)" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Damp stays below</b><p>A damp course at least 150 mm above the ground, joined to the membrane under the floor.</p></li><li><svg viewBox="0 2 250 56" aria-hidden="true"><path d="M20 12H232V34H20Z" fill="var(--board)" fill-opacity=".35"/><path d="M20 34H232V56H20Z" fill="var(--stage)"/><path d="M20 12H232M20 34H232" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/><path d="M116 4H134V36H116ZM98 36H152V48H98Z" fill="var(--w2b)"/></svg><b>It stands on firm ground</b><p>Foundations go down through the topsoil. Draw them, even at first year.</p></li></ul></aside>
+</div></div>
+
+<section id="r1"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 1</div><div><h2>Get everyone in</h2><p>You are given the height of the floor above the path and the slope of the ramp. Work out how far away the ramp has to start. The slopes are the limits in Irish guidance for buildings other than houses, TGD M 2022.</p></div></div>
+<div class="board" id="r1b"><div class="sheet"><div class="phead"><span class="lbl" id="r1h"></span><span class="lbl" id="r1w"></span></div><div id="r1s"></div><div id="r1c"></div></div><aside class="tray" id="r1t" aria-live="polite"></aside></div>
+</div></section>
+<section id="r2"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 2</div><div><h2>One thing is wrong</h2><p>The bottom of a wall, simplified. Each drawing has a single mistake that would let in water or cold, or let the wall sink. Find it.</p></div></div>
+<div class="board" id="r2b"><div class="sheet"><div class="phead"><span class="lbl" id="r2h"></span><span class="lbl" id="r2w"></span></div><div id="r2s"></div><div id="r2c"></div></div><aside class="tray" id="r2t" aria-live="polite"></aside></div>
+</div></section>
+<section id="r3"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 3</div><div><h2>Balance the dig</h2><p>A level floor on a slope means digging into one side and building up the other. Set the level so that the two match. Close scores one, very close scores two.</p></div></div>
+<div class="board" id="r3b"><div class="sheet"><div class="phead"><span class="lbl" id="r3h"></span><span class="lbl" id="r3w"></span></div><div id="r3s"></div><div id="r3c"></div></div><aside class="tray" id="r3t" aria-live="polite"></aside></div>
+</div></section>
+
+<section id="paper"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">On paper</div><div><h2>Now go and find an edge</h2><p>Thirty minutes, in pairs, at 1:20 then 1:10, with a tape and a marble.</p></div></div>
+<ol class="steps"><li><p>Find a door into the college. Measure from the path to the floor and from the door to where the slope begins. Work out the gradient.</p></li><li><p>Put the marble down in front of the door. Draw an arrow for the way it rolls. Find where the water goes: a drain, a channel, a gully.</p></li><li><p>Draw the section at 1:20, two metres either side of the door, with a person arriving. Ground in your heaviest line, unbroken.</p></li><li><p>Draw the last half metre again at 1:10. Show the wall, the floor, the damp course and what you think is under them. Swap, and pretend to be rain on your partner’s drawing.</p></li></ol>
+<div class="callout"><h3>Drawing what you cannot see</h3><p>You will not know everything that is under the floor yet, and nobody expects you to. Draw your best guess in light line, label it with a question mark and ask in the next tutorial. A foundation in the wrong place starts a useful conversation. A building drawn floating on a thin line does not.</p></div>
+<div class="done-panel"><div id="grade">2H</div><div><h3>Your line so far</h3><p id="gt"></p><p id="cm" aria-live="polite"></p></div><div class="btns"><button id="copy" class="btn">Copy my result</button><button id="again" class="btn alt">Start over</button></div></div>
+</div></section>
+</main>
+
+<footer>
+  <div class="wrap"><span>ATU Sligo · Department of Architecture · Visual Literacy, Year 1</span><span class="credit">Created by R McNally</span><a href="drawing.html">All drawing games →</a></div>
+</footer>
+
+<script src="js/draw-core.js"></script>
+<script src="js/draw-boxes.js"></script>
+<script src="js/draw-ground.js"></script>
+</body>
+</html>

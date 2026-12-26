@@ -190,7 +190,7 @@
      "model.html"
     ]
    },
-   "groupNote": "The five hand-drawing games. Switch the menu page off to hide the whole toolkit and its menu link, or switch off one game to take it out of the list."
+   "groupNote": "The hand-drawing games. Switch the menu page off to hide the whole toolkit and its menu link, or switch off one game to take it out of the list."
   },
   {
    "id": "draw-weight",
@@ -246,6 +246,66 @@
    "label": "Trust your eye · sketching in proportion",
    "pages": [
     "draw-eye.html"
+   ],
+   "on": true,
+   "from": "",
+   "note": "",
+   "parent": "drawing"
+  },
+  {
+   "id": "draw-plan",
+   "group": "Drawing toolkit",
+   "label": "Walk the plan · plan",
+   "pages": [
+    "draw-plan.html"
+   ],
+   "on": true,
+   "from": "",
+   "note": "",
+   "parent": "drawing"
+  },
+  {
+   "id": "draw-section",
+   "group": "Drawing toolkit",
+   "label": "Stand in the section · section",
+   "pages": [
+    "draw-section.html"
+   ],
+   "on": true,
+   "from": "",
+   "note": "",
+   "parent": "drawing"
+  },
+  {
+   "id": "draw-elevation",
+   "group": "Drawing toolkit",
+   "label": "Face it square · elevation",
+   "pages": [
+    "draw-elevation.html"
+   ],
+   "on": true,
+   "from": "",
+   "note": "",
+   "parent": "drawing"
+  },
+  {
+   "id": "draw-land",
+   "group": "Drawing toolkit",
+   "label": "Read the land · site, macro scale",
+   "pages": [
+    "draw-land.html"
+   ],
+   "on": true,
+   "from": "",
+   "note": "",
+   "parent": "drawing"
+  },
+  {
+   "id": "draw-ground",
+   "group": "Drawing toolkit",
+   "label": "Meet the ground · site, micro scale",
+   "pages": [
+    "draw-ground.html"
    ],
    "on": true,
    "from": "",
@@ -435,7 +495,12 @@
     "draw-scale",
     "draw-cut",
     "draw-symbols",
-    "draw-eye"
+    "draw-eye",
+    "draw-plan",
+    "draw-section",
+    "draw-elevation",
+    "draw-land",
+    "draw-ground"
    ]
   },
   {
@@ -468,7 +533,12 @@
     "draw-scale",
     "draw-cut",
     "draw-symbols",
-    "draw-eye"
+    "draw-eye",
+    "draw-plan",
+    "draw-section",
+    "draw-elevation",
+    "draw-land",
+    "draw-ground"
    ]
   },
   {
@@ -509,7 +579,12 @@
     "draw-scale",
     "draw-cut",
     "draw-symbols",
-    "draw-eye"
+    "draw-eye",
+    "draw-plan",
+    "draw-section",
+    "draw-elevation",
+    "draw-land",
+    "draw-ground"
    ]
   }
  ]

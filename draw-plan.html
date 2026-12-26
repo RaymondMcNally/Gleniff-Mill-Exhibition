@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Walk the plan · Gleniff Mill</title>
+<meta name="description" content="A game: an introduction to drawing and reading plans for first-year architecture students. They raise and lower the plan cut through a small house, decide what is cut, below, overhead or hidden, find where a view was taken from and draw furniture to its real size. ATU Sligo, Department of Architecture.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/drawing.css">
+<style>
+.duo{display:grid;grid-template-columns:1fr 1fr}
+.abc{grid-template-columns:repeat(3,1fr)}.abc button{text-align:center}
+</style>
+<script src="js/access.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Gleniff Mill <span>Drawing</span></a>
+    <nav aria-label="Pages">
+      <a href="index.html">Start here</a><a href="contours.html">Contours</a><a href="sun.html">Sun &amp; climate</a><a href="kit.html">Model kit</a><a href="model.html">Your model</a><a href="drawing.html" class="nav-current" aria-current="page">Drawing</a><a href="advanced.html">Advanced</a>
+    </nav>
+  </div>
+</header>
+
+<main class="draw">
+<div class="gbar"><div class="wrap"><div class="gname"><a href="drawing.html">Drawing toolkit</a> <span>Plan</span></div>
+<nav aria-label="On this page"><a href="#r1">Round 1</a><a href="#r2">Round 2</a><a href="#r3">Round 3</a><a href="#paper">On paper</a><b id="ptsTop">0/20</b></nav></div><div id="yl"></div></div>
+<div class="wrap" id="over">
+<div class="cg-head"><div><p class="eyebrow">Hand drawing, first year</p><h1>Walk the <em>plan</em>.</h1>
+<p class="lede">A plan is not a map of the floor. It is a level slice through the building at chest height, looking down. Once you know where the slice is, you know how to draw everything in it.</p></div>
+<div class="score" aria-live="polite"><div><span class="lbl">Points</span><b id="pts">0/20</b></div><div><span class="lbl">Grade</span><b id="gr">2H</b></div><div><span class="lbl">Views found</span><b id="sv">–</b></div></div></div>
+<div class="stages"><a href="#r1"><span class="n">Round 1</span><b>Cut, below, above or hidden?</b><small>six things</small></a><a href="#r2"><span class="n">Round 2</span><b>Where are you standing?</b><small>six views</small></a><a href="#r3"><span class="n">Round 3</span><b>Draw it to size</b><small>four things, two points each</small></a><a href="#paper"><span class="n">Then</span><b>On paper</b><small>fifteen minutes, in pairs</small></a></div>
+<div class="board">
+<div class="sheet"><div class="phead"><span class="lbl" id="oh">The house, sliced</span><span class="lbl" id="ow">Section and plan</span></div>
+<div class="duo"><div id="oa"></div><div id="os2"></div></div><div class="ctl"><label for="or">Raise the cut</label><input type="range" id="or" min=".2" max="2.5" step=".05" value="1.2"></div><p class="why" id="oy"></p></div>
+<aside class="tray"><span class="lbl">Four ways to draw a thing</span><ul class="key"><li><svg viewBox="0 8 250 30" aria-hidden="true"><path d="M14 16H236V30H14Z" fill="var(--w2b)"/></svg><b>Cut</b><p>The slice went through it. Heavy outline, filled in.</p></li><li><svg viewBox="0 8 250 30" aria-hidden="true"><path d="M14 14H236V32H14Z" fill="none" stroke="var(--whb)" stroke-width="1.6"/></svg><b>Below</b><p>You look down on it. A thin line for each edge you see.</p></li><li><svg viewBox="0 8 250 30" aria-hidden="true"><path d="M14 14H236V32H14Z" fill="none" stroke="var(--whb)" stroke-width="1.6" stroke-dasharray="8 6"/></svg><b>Above</b><p>It is over your head: a beam, a roof edge, a wall press. Dashed.</p></li><li><svg viewBox="0 8 250 30" aria-hidden="true"><path d="M14 23H236" stroke="var(--rule)" stroke-width="1.4"/></svg><b>Hidden</b><p>Something solid is in the way. Leave it for another drawing.</p></li></ul></aside>
+</div></div>
+
+<section id="r1"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 1</div><div><h2>Cut, below, above or hidden?</h2><p>The red dashed line is the plan cut, 1.2 m above the floor. The section shows you one thing in red. Say how it should look in the plan.</p></div></div>
+<div class="board" id="r1b"><div class="sheet"><div class="phead"><span class="lbl" id="r1h"></span><span class="lbl" id="r1w"></span></div><div id="r1s"></div><div id="r1c"></div></div><aside class="tray" id="r1t" aria-live="polite"></aside></div>
+</div></section>
+<section id="r2"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 2</div><div><h2>Where are you standing?</h2><p>You are given a view of a room and a plan with three people in it. Work out whose eyes you are looking through.</p></div></div>
+<div class="board" id="r2b"><div class="sheet"><div class="phead"><span class="lbl" id="r2h"></span><span class="lbl" id="r2w"></span></div><div id="r2s"></div><div id="r2c"></div></div><aside class="tray" id="r2t" aria-live="polite"></aside></div>
+</div></section>
+<section id="r3"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 3</div><div><h2>Draw it to size</h2><p>The only clue is your own body, seen from above. Get the length and the width right.</p></div></div>
+<div class="board" id="r3b"><div class="sheet"><div class="phead"><span class="lbl" id="r3h"></span><span class="lbl" id="r3w"></span></div><div id="r3s"></div><div id="r3c"></div></div><aside class="tray" id="r3t" aria-live="polite"></aside></div>
+</div></section>
+
+<section id="paper"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">On paper</div><div><h2>Now draw the room you are in</h2><p>Fifteen minutes, in pairs, at 1:50 on A3. Measure with your feet and arms first, then check with a tape.</p></div></div>
+<ol class="steps"><li><p>Measure yourself: your pace, your arm span, and the height of your eyes and hips. Write them in the corner of the sheet.</p></li><li><p>Draw the plan of the room at 1:50 from those measurements. Cut at 1.2 m. Heavy for what you cut, thin for what you look down on, dashed for what is overhead.</p></li><li><p>Stand somewhere in the room and sketch what you see. Do not say where you stood.</p></li><li><p>Swap sheets. Your partner marks on your plan where the sketch was taken and which way you were facing. Then check three sizes with the tape.</p></li></ol>
+<div class="callout"><h3>Before you leave a plan</h3><p>Walk through it with your pencil, from the street to the furthest room. Open every door. Can you get past it once it is open? Can you pull out the chair? Is there light where you are standing? If the pencil gets stuck, so will the person.</p></div>
+<div class="done-panel"><div id="grade">2H</div><div><h3>Your line so far</h3><p id="gt"></p><p id="cm" aria-live="polite"></p></div><div class="btns"><button id="copy" class="btn">Copy my result</button><button id="again" class="btn alt">Start over</button></div></div>
+</div></section>
+</main>
+
+<footer>
+  <div class="wrap"><span>ATU Sligo · Department of Architecture · Visual Literacy, Year 1</span><span class="credit">Created by R McNally</span><a href="drawing.html">All drawing games →</a></div>
+</footer>
+
+<script src="js/draw-core.js"></script>
+<script src="js/draw-boxes.js"></script>
+<script src="js/draw-plan.js"></script>
+</body>
+</html>

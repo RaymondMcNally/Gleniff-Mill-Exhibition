@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Face it square · Gleniff Mill</title>
+<meta name="description" content="A game: an introduction to drawing elevations for first-year architecture students. They step back until perspective disappears, name the face of a building from the north point, put blocks in order of depth and cast 45 degree shadows. ATU Sligo, Department of Architecture.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/drawing.css">
+<style>
+.hit{cursor:pointer}.hit:hover{fill:var(--engrave);fill-opacity:.15}
+</style>
+<script src="js/access.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Gleniff Mill <span>Drawing</span></a>
+    <nav aria-label="Pages">
+      <a href="index.html">Start here</a><a href="contours.html">Contours</a><a href="sun.html">Sun &amp; climate</a><a href="kit.html">Model kit</a><a href="model.html">Your model</a><a href="drawing.html" class="nav-current" aria-current="page">Drawing</a><a href="advanced.html">Advanced</a>
+    </nav>
+  </div>
+</header>
+
+<main class="draw">
+<div class="gbar"><div class="wrap"><div class="gname"><a href="drawing.html">Drawing toolkit</a> <span>Elevation</span></div>
+<nav aria-label="On this page"><a href="#r1">Round 1</a><a href="#r2">Round 2</a><a href="#r3">Round 3</a><a href="#paper">On paper</a><b id="ptsTop">0/20</b></nav></div><div id="yl"></div></div>
+<div class="wrap" id="over">
+<div class="cg-head"><div><p class="eyebrow">Hand drawing, first year</p><h1>Face it <em>square</em>.</h1>
+<p class="lede">Nobody has ever seen an elevation. It is what a building would look like from infinitely far away, with nothing shrinking. That makes it easy to measure and hard to read, unless you draw the depth back in.</p></div>
+<div class="score" aria-live="polite"><div><span class="lbl">Points</span><b id="pts">0/20</b></div><div><span class="lbl">Grade</span><b id="gr">2H</b></div><div><span class="lbl">Faces named</span><b id="sv">–</b></div></div></div>
+<div class="stages"><a href="#r1"><span class="n">Round 1</span><b>Name that face</b><small>six faces</small></a><a href="#r2"><span class="n">Round 2</span><b>Nearest first</b><small>three buildings, two points each</small></a><a href="#r3"><span class="n">Round 3</span><b>Cast the shadow</b><small>four shadows, two points each</small></a><a href="#paper"><span class="n">Then</span><b>On paper</b><small>twenty minutes, outside</small></a></div>
+<div class="board">
+<div class="sheet"><div class="phead"><span class="lbl" id="oh">Step back</span><span class="lbl" id="ow">5 m back</span></div>
+<div id="os"></div><div class="ctl"><label for="or">Walk backwards</label><input type="range" id="or" min="0" max="1" step=".005" value="0"></div><p class="why" id="oy"></p></div>
+<aside class="tray"><span class="lbl">Four rules</span><ul class="key"><li><svg viewBox="0 2 250 56" aria-hidden="true"><path d="M50 52V20H120V52M120 52V8H156V52M156 52V30H205V52" stroke="var(--whb)" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/><path d="M36 20h-6v32h6M214 30h6v22h-6" stroke="var(--cut)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 52H232" stroke="var(--whb)" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/></svg><b>True size</b><p>Every height and width can be measured. Nothing shrinks with distance.</p></li><li><svg viewBox="0 2 250 56" aria-hidden="true"><path d="M85 14H165V46H85Z" stroke="var(--whb)" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4"/><path d="M165 30H214M206 24l8 6l-8 6" stroke="var(--cut)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Named for the way it faces</b><p>The north elevation is the wall that looks north. You stand to the north of it.</p></li><li><svg viewBox="0 2 250 56" aria-hidden="true"><path d="M150 52V10H200V52" stroke="var(--whb)" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width=".7"/><path d="M96 52V20H150V52" stroke="var(--whb)" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.6"/><path d="M50 52V32H112V52Z" fill="var(--stage)"/><path d="M50 52V32H112V52" stroke="var(--whb)" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/><path d="M30 52H222" stroke="var(--whb)" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/></svg><b>Nearer is heavier</b><p>The closest outline gets the darkest line. Each step back gets lighter.</p></li><li><svg viewBox="0 2 250 56" aria-hidden="true"><path d="M60 8H190V52H60Z" stroke="var(--whb)" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.4"/><path d="M96 18L112 34H168V28L152 14Z" fill="var(--ink)" fill-opacity=".3"/><path d="M96 14H152V18H96Z" fill="var(--paper)" stroke="var(--whb)" stroke-width="2"/></svg><b>Shadows show depth</b><p>Light comes over your left shoulder at 45°. A shadow is as wide as the thing is deep.</p></li></ul></aside>
+</div></div>
+
+<section id="r1"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 1</div><div><h2>Name that face</h2><p>North is not always at the top of the sheet. Find the north point first, then say which elevation the person is about to draw.</p></div></div>
+<div class="board" id="r1b"><div class="sheet"><div class="phead"><span class="lbl" id="r1h"></span><span class="lbl" id="r1w"></span></div><div id="r1s"></div><div id="r1c"></div></div><aside class="tray" id="r1t" aria-live="polite"></aside></div>
+</div></section>
+<section id="r2"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 2</div><div><h2>Nearest first</h2><p>An elevation squashes everything on to one flat sheet. Use the plan to work out what is in front, then see what line weight does.</p></div></div>
+<div class="board" id="r2b"><div class="sheet"><div class="phead"><span class="lbl" id="r2h"></span><span class="lbl" id="r2w"></span></div><div id="r2s"></div><div id="r2c"></div></div><aside class="tray" id="r2t" aria-live="polite"></aside></div>
+</div></section>
+<section id="r3"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 3</div><div><h2>Cast the shadow</h2><p>By convention the light falls at 45° in plan and in elevation. One point for how far across the shadow goes, one for how far down.</p></div></div>
+<div class="board" id="r3b"><div class="sheet"><div class="phead"><span class="lbl" id="r3h"></span><span class="lbl" id="r3w"></span></div><div id="r3s"></div><div id="r3c"></div></div><aside class="tray" id="r3t" aria-live="polite"></aside></div>
+</div></section>
+
+<section id="paper"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">On paper</div><div><h2>Now draw the building across the road</h2><p>Twenty minutes, in pairs, standing square to one front, at 1:100 on A3.</p></div></div>
+<ol class="steps"><li><p>Pace the width of the front. For the heights, count courses of block or brick: three brick courses are 225 mm, and one course of blocks is the same.</p></li><li><p>Draw the ground, the outline and the openings in light line. Check that every window sill and door head lines up with its neighbours.</p></li><li><p>Go over it from near to far: heavy for what is closest to you, medium for the main wall, light for what is set back.</p></li><li><p>Add 45° shadows under the eaves, sills and canopy. Label it with the way it faces, then swap. Your partner says which part sticks out furthest and by how much.</p></li></ol>
+<div class="callout"><h3>What an elevation leaves out</h3><p>The sky, the road and the building next door. Put them back. Draw the ground as a heavy line that runs past both ends, add the outline of the neighbours, a tree and a person at the door. Without them nobody can tell whether it is a house or a shed.</p></div>
+<div class="done-panel"><div id="grade">2H</div><div><h3>Your line so far</h3><p id="gt"></p><p id="cm" aria-live="polite"></p></div><div class="btns"><button id="copy" class="btn">Copy my result</button><button id="again" class="btn alt">Start over</button></div></div>
+</div></section>
+</main>
+
+<footer>
+  <div class="wrap"><span>ATU Sligo · Department of Architecture · Visual Literacy, Year 1</span><span class="credit">Created by R McNally</span><a href="drawing.html">All drawing games →</a></div>
+</footer>
+
+<script src="js/draw-core.js"></script>
+<script src="js/draw-boxes.js"></script>
+<script src="js/draw-elevation.js"></script>
+</body>
+</html>

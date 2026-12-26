@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Stand in the section · Gleniff Mill</title>
+<meta name="description" content="A game: an introduction to drawing building sections for first-year architecture students. They watch noon sunlight move through a room, fill in everything the cut touched, set real heights beside a person and project sunlight across the floor. ATU Sligo, Department of Architecture.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/drawing.css">
+<style>
+.hit{cursor:pointer}.hit:hover{fill:var(--engrave);fill-opacity:.18}
+</style>
+<script src="js/access.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Gleniff Mill <span>Drawing</span></a>
+    <nav aria-label="Pages">
+      <a href="index.html">Start here</a><a href="contours.html">Contours</a><a href="sun.html">Sun &amp; climate</a><a href="kit.html">Model kit</a><a href="model.html">Your model</a><a href="drawing.html" class="nav-current" aria-current="page">Drawing</a><a href="advanced.html">Advanced</a>
+    </nav>
+  </div>
+</header>
+
+<main class="draw">
+<div class="gbar"><div class="wrap"><div class="gname"><a href="drawing.html">Drawing toolkit</a> <span>Section</span></div>
+<nav aria-label="On this page"><a href="#r1">Round 1</a><a href="#r2">Round 2</a><a href="#r3">Round 3</a><a href="#paper">On paper</a><b id="ptsTop">0/20</b></nav></div><div id="yl"></div></div>
+<div class="wrap" id="over">
+<div class="cg-head"><div><p class="eyebrow">Hand drawing, first year</p><h1>Stand in the <em>section</em>.</h1>
+<p class="lede">A plan tells you where things are. A section tells you what it is like to be there: how high, how bright, how close to the ground. It is the drawing with people in it.</p></div>
+<div class="score" aria-live="polite"><div><span class="lbl">Points</span><b id="pts">0/20</b></div><div><span class="lbl">Grade</span><b id="gr">2H</b></div><div><span class="lbl">Heights</span><b id="sv">–</b></div></div></div>
+<div class="stages"><a href="#r1"><span class="n">Round 1</span><b>What did the cut touch?</b><small>three sections, two points each</small></a><a href="#r2"><span class="n">Round 2</span><b>Set the height</b><small>six heights</small></a><a href="#r3"><span class="n">Round 3</span><b>Draw the sunlight</b><small>four rooms, two points each</small></a><a href="#paper"><span class="n">Then</span><b>On paper</b><small>twenty minutes, in pairs</small></a></div>
+<div class="board">
+<div class="sheet"><div class="phead"><span class="lbl" id="oh">One room, one year</span><span class="lbl" id="ow">21 March, noon</span></div>
+<div id="os"></div><div class="ctl"><label for="or">Winter to summer</label><input type="range" id="or" min="0" max="6" step="1" value="3"></div><p class="why" id="oy"></p></div>
+<aside class="tray"><span class="lbl">What only a section shows</span><ul class="key"><li><svg viewBox="0 4 250 54" aria-hidden="true"><path d="M60 50V12H190V50H182V20H68V50Z" fill="var(--w2b)"/><path d="M40 50H210V55H40Z" fill="var(--w2b)"/></svg><b>What is solid</b><p>Ground, floor, walls and roof in one unbroken black line.</p></li><li><svg viewBox="0 4 250 54" aria-hidden="true"><path d="M60 50V12H190V50H182V20H68V50Z" fill="var(--w2b)"/><path d="M40 50H210V55H40Z" fill="var(--w2b)"/><circle cx="100" cy="28" r="3" stroke="var(--whb)" stroke-width="1.500" fill="none"/><path d="M100 31V42M100 42l-4 8M100 42l4 8M100 34l-5 6M100 34l5 6" stroke="var(--whb)" stroke-width="1.500" fill="none"/><path d="M160 20V50M155 20h10M155 50h10" stroke="var(--cut)" stroke-width="2" fill="none"/></svg><b>How high it is</b><p>Put a person in every section. Height means nothing without one.</p></li><li><svg viewBox="0 4 250 54" aria-hidden="true"><path d="M60 50V38H68V50ZM60 12H190V50H182V20H68V24H60Z" fill="var(--w2b)"/><path d="M40 50H210V55H40Z" fill="var(--w2b)"/><path d="M64 26L112 50M64 38L88 50" stroke="var(--cut)" stroke-width="2" fill="none"/></svg><b>Where light falls</b><p>Draw the ray through the edge of the opening at the angle of the sun.</p></li><li><svg viewBox="0 4 250 54" aria-hidden="true"><path d="M60 50V12H190V50H182V20H68V50Z" fill="var(--w2b)"/><path d="M18 34L60 40V48H190V28L236 22V57H18Z" fill="var(--w2b)"/></svg><b>How it meets the ground</b><p>Dug in, sitting on top or lifted up. The ground is part of the drawing.</p></li></ul></aside>
+</div></div>
+
+<section id="r1"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 1</div><div><h2>What did the cut touch?</h2><p>The section is drawn, but nobody has filled it in. Use the red line on the plan to decide what was sliced, and fill it in. One mistake costs one point.</p></div></div>
+<div class="board" id="r1b"><div class="sheet"><div class="phead"><span class="lbl" id="r1h"></span><span class="lbl" id="r1w"></span></div><div id="r1s"></div><div id="r1c"></div></div><aside class="tray" id="r1t" aria-live="polite"></aside></div>
+</div></section>
+<section id="r2"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 2</div><div><h2>Set the height</h2><p>Things in a section have to fit a body. Drag the red line until the height feels right for the person standing beside it.</p></div></div>
+<div class="board" id="r2b"><div class="sheet"><div class="phead"><span class="lbl" id="r2h"></span><span class="lbl" id="r2w"></span></div><div id="r2s"></div><div id="r2c"></div></div><aside class="tray" id="r2t" aria-live="polite"></aside></div>
+</div></section>
+<section id="r3"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 3</div><div><h2>Draw the sunlight</h2><p>You have the angle of the sun at noon in Sligo. Find where the light starts and stops, as you would with a set square.</p></div></div>
+<div class="board" id="r3b"><div class="sheet"><div class="phead"><span class="lbl" id="r3h"></span><span class="lbl" id="r3w"></span></div><div id="r3s"></div><div id="r3c"></div></div><aside class="tray" id="r3t" aria-live="polite"></aside></div>
+</div></section>
+
+<section id="paper"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">On paper</div><div><h2>Now put yourself in one</h2><p>Twenty minutes, in pairs, at 1:20 on A3, with a tape and an adjustable set square.</p></div></div>
+<ol class="steps"><li><p>Choose a line through the room that crosses a window. Measure the heights along it: sill, head, ceiling, table, seat.</p></li><li><p>Draw the ground, floor, walls and roof first, as one heavy line that never breaks. Then the thin lines beyond.</p></li><li><p>Measure your partner standing and sitting, at eye, elbow and hip. Draw them in, doing something.</p></li><li><p>Draw the noon sun for today through the window. In Sligo it is about 12° up in late December, 36° in March and September, and 59° in June. Shade where it lands. The sun is highest at about 12.30 on a winter clock and 1.30 on a summer one.</p></li></ol>
+<div class="callout"><h3>Where to put the cut</h3><p>Cut where something happens to the height or the light: the stair, the tall room, the window seat, the step in the ground. If the section you get is a row of plain boxes, move the line. Then check that the ground runs all the way across the sheet. A building is never floating.</p></div>
+<div class="done-panel"><div id="grade">2H</div><div><h3>Your line so far</h3><p id="gt"></p><p id="cm" aria-live="polite"></p></div><div class="btns"><button id="copy" class="btn">Copy my result</button><button id="again" class="btn alt">Start over</button></div></div>
+</div></section>
+</main>
+
+<footer>
+  <div class="wrap"><span>ATU Sligo · Department of Architecture · Visual Literacy, Year 1</span><span class="credit">Created by R McNally</span><a href="drawing.html">All drawing games →</a></div>
+</footer>
+
+<script src="js/draw-core.js"></script>
+<script src="js/draw-boxes.js"></script>
+<script src="js/draw-section.js"></script>
+</body>
+</html>

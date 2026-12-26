@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Read the land · Gleniff Mill</title>
+<meta name="description" content="A game: an introduction to site plans and contours for first-year architecture students, set on the survey of the Gleniff Barytes Mill. They compare one site at four scales, find which way water runs, turn a long building to the slope and choose places to build from contours. ATU Sligo, Department of Architecture.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/drawing.css">
+<style>
+#oc button{font-size:.9rem;padding-inline:4px}
+</style>
+<script src="js/access.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Gleniff Mill <span>Drawing</span></a>
+    <nav aria-label="Pages">
+      <a href="index.html">Start here</a><a href="contours.html">Contours</a><a href="sun.html">Sun &amp; climate</a><a href="kit.html">Model kit</a><a href="model.html">Your model</a><a href="drawing.html" class="nav-current" aria-current="page">Drawing</a><a href="advanced.html">Advanced</a>
+    </nav>
+  </div>
+</header>
+
+<main class="draw">
+<div class="gbar"><div class="wrap"><div class="gname"><a href="drawing.html">Drawing toolkit</a> <span>Site, macro</span></div>
+<nav aria-label="On this page"><a href="#r1">Round 1</a><a href="#r2">Round 2</a><a href="#r3">Round 3</a><a href="#paper">On paper</a><b id="ptsTop">0/20</b></nav></div><div id="yl"></div></div>
+<div class="wrap" id="over">
+<div class="cg-head"><div><p class="eyebrow">Hand drawing, first year</p><h1>Read the <em>land</em>.</h1>
+<p class="lede">Before a building is a building it is a mark on a hillside. This is your own site, the mill at Gleniff, drawn from the survey. Learn to feel the slope in the lines and you will know where to stand.</p></div>
+<div class="score" aria-live="polite"><div><span class="lbl">Points</span><b id="pts">0/20</b></div><div><span class="lbl">Grade</span><b id="gr">2H</b></div><div><span class="lbl">Aim</span><b id="sv">–</b></div></div></div>
+<div class="stages"><a href="#r1"><span class="n">Round 1</span><b>Where does the rain go?</b><small>six spots</small></a><a href="#r2"><span class="n">Round 2</span><b>Turn it to the slope</b><small>three buildings, two points each</small></a><a href="#r3"><span class="n">Round 3</span><b>Find the place</b><small>four briefs, two points each</small></a><a href="#paper"><span class="n">Then</span><b>On paper</b><small>thirty minutes, in pairs</small></a></div>
+<div class="board">
+<div class="sheet"><div class="phead"><span class="lbl" id="oh">One place, four scales</span><span class="lbl" id="ow">1:2500</span></div>
+<div id="os"></div><div class="ctl row" id="oc"><button data-j="0">1:2500</button><button data-j="1">1:1250</button><button data-j="2">1:500</button><button data-j="3">1:200</button></div><p class="why" id="oy"></p></div>
+<aside class="tray"><span class="lbl">Four things contours say</span><ul class="key"><li><svg viewBox="0 2 250 56" aria-hidden="true"><path d="M24 6Q34 30 22 54" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-width="1.3"/><path d="M33 6Q43 30 31 54" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-width="1.3"/><path d="M42 6Q52 30 40 54" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-width="1.3"/><path d="M51 6Q61 30 49 54" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-width="1.3"/><path d="M60 6Q70 30 58 54" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-width="1.3"/><path d="M69 6Q79 30 67 54" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-width="1.3"/><path d="M78 6Q88 30 76 54" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-width="1.3"/><path d="M87 6Q97 30 85 54" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-width="1.3"/><path d="M140 6Q150 30 136 54" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-width="1.3"/><path d="M176 6Q186 30 172 54" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-width="1.3"/><path d="M212 6Q222 30 208 54" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-width="1.3"/></svg><b>Close is steep, wide is gentle</b><p>Each line is one step up. Lines packed together are a hard climb.</p></li><li><svg viewBox="0 2 250 56" aria-hidden="true"><path d="M30 14Q125 26 220 12M26 30Q125 42 224 28M22 46Q125 58 228 44" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-width="1.3"/><path d="M118 8L124 50M117 43l7 8l5 -9" stroke="var(--engrave)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Water crosses at right angles</b><p>It takes the shortest way down, from the higher number to the lower.</p></li><li><svg viewBox="0 2 250 56" aria-hidden="true"><path d="M20 54Q90 50 125 30Q160 50 230 54" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-width="1.3"/><path d="M20 41Q90 37 125 17Q160 37 230 41" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-width="1.3"/><path d="M20 28Q90 24 125 4Q160 24 230 28" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-width="1.3"/><path d="M125 6V56" stroke="var(--engrave)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Streams make a V</b><p>The point of the V is upstream.</p></li><li><svg viewBox="0 2 250 56" aria-hidden="true"><path d="M20 16Q125 26 230 12M20 32Q125 42 230 28M20 48Q125 58 230 44" stroke="var(--whb)" fill="none" stroke-linecap="round" stroke-width="1.3"/><path d="M84 25L166 24V36L84 37Z" fill="var(--paper)" stroke="var(--cut)" stroke-width="2.4"/></svg><b>Long buildings lie along</b><p>Set the long side along a contour and the ground under it is nearly level.</p></li></ul></aside>
+</div></div>
+
+<section id="r1"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 1</div><div><h2>Where does the rain go?</h2><p>These are real pieces of the hill at Gleniff, with north at the top. Turn the arrow to point straight downhill. Within 20° scores.</p></div></div>
+<div class="board" id="r1b"><div class="sheet"><div class="phead"><span class="lbl" id="r1h"></span><span class="lbl" id="r1w"></span></div><div id="r1s"></div><div id="r1c"></div></div><aside class="tray" id="r1t" aria-live="polite"></aside></div>
+</div></section>
+<section id="r2"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 2</div><div><h2>Turn it to the slope</h2><p>A long building with one level floor has landed at the wrong angle. Turn it until the hill disturbs it least. Close scores one, very close scores two.</p></div></div>
+<div class="board" id="r2b"><div class="sheet"><div class="phead"><span class="lbl" id="r2h"></span><span class="lbl" id="r2w"></span></div><div id="r2s"></div><div id="r2c"></div></div><aside class="tray" id="r2t" aria-live="polite"></aside></div>
+</div></section>
+<section id="r3"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">Round 3</div><div><h2>Find the place</h2><p>The whole site, with a different brief each time. Drag the building to a spot that answers both halves. There is more than one right answer.</p></div></div>
+<div class="board" id="r3b"><div class="sheet"><div class="phead"><span class="lbl" id="r3h"></span><span class="lbl" id="r3w"></span></div><div id="r3s"></div><div id="r3c"></div></div><aside class="tray" id="r3t" aria-live="polite"></aside></div>
+</div></section>
+
+<section id="paper"><div class="wrap">
+<div class="sec-head"><div class="eyebrow">On paper</div><div><h2>Now do it on the real sheet</h2><p>Thirty minutes, in pairs, with the 1:500 site plan of the mill, tracing paper and a piece of thin card.</p></div></div>
+<ol class="steps"><li><p>Lay tracing paper on the plan. Trace every 5 m contour in one steady line and write its height on it.</p></li><li><p>Mark five spots. From each, draw an arrow straight downhill until it meets the stream or the river. You have just drawn the drainage of the site.</p></li><li><p>Cut your building’s footprint from card at 1:500. Try it in three places and at three angles. Write one line about each: how steep, how you arrive, what you see.</p></li><li><p>Pick one. Draw a section straight up the slope through it, at the same scale, with a person outside the door. Swap, and ask your partner to find that person on the plan.</p></li></ol>
+<div class="callout"><h3>Which scale do I use?</h3><p>Pick the question first. Where in the valley is it? 1:2500. How do I get to it? 1:1250 or 1:1000. How does it sit among the trees and slopes? 1:500. How do I walk from the ground into the room? 1:200. If a drawing has nothing to say at its scale, change the scale and don’t add detail.</p></div>
+<div class="done-panel"><div id="grade">2H</div><div><h3>Your line so far</h3><p id="gt"></p><p id="cm" aria-live="polite"></p></div><div class="btns"><button id="copy" class="btn">Copy my result</button><button id="again" class="btn alt">Start over</button></div></div>
+</div></section>
+</main>
+
+<footer>
+  <div class="wrap"><span>ATU Sligo · Department of Architecture · Visual Literacy, Year 1</span><span class="credit">Created by R McNally</span><a href="drawing.html">All drawing games →</a></div>
+</footer>
+
+<script src="js/draw-core.js"></script>
+<script src="js/draw-boxes.js"></script>
+<script src="js/draw-map.js"></script>
+<script src="js/draw-land.js"></script>
+</body>
+</html>

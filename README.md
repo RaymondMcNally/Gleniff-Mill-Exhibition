@@ -118,16 +118,21 @@ It is listed only in `access.json`: item `design` (the page, with its "Design" m
 **To remove it completely:** delete `design.html`, `css/design.css` and `js/design.js`, and delete the `design`, `design-developed` and `design-portfolio` items from `access.json` (also from the `open` lists of any stages). Nothing else on the site refers to it.
 
 ## Drawing toolkit add-on
-`drawing.html` is the front page for five hand-drawing games for first years, each worth 20 points over three rounds with an exercise on paper at the end:
+`drawing.html` is the front page for ten hand-drawing games for first years, each worth 20 points over three rounds with an exercise on paper at the end:
 - `draw-weight.html` — Weigh the line (line weight)
 - `draw-scale.html` — Read the rule (scale and measuring)
 - `draw-cut.html` — Cut it open (plan, section and elevation)
 - `draw-symbols.html` — Make it buildable (symbols, dimensions and lettering)
 - `draw-eye.html` — Trust your eye (sketching in proportion)
+- `draw-plan.html` — Walk the plan (what a plan cuts, where you are standing, sizes)
+- `draw-section.html` — Stand in the section (what is cut, heights, sunlight at noon in Sligo)
+- `draw-elevation.html` — Face it square (naming faces, line weight for depth, 45° shadows)
+- `draw-land.html` — Read the land (site at macro scale, on the Gleniff survey)
+- `draw-ground.html` — Meet the ground (site at micro scale: ramps, wall and floor junction, cut and fill)
 
-Styles are in `css/drawing.css` (loaded after `site.css`). `js/draw-core.js` is shared by the last four; each game has its own script, `js/draw-<name>.js`. Points are kept in the student's browser (`localStorage`, `gleniff-draw-<name>`) and shown on the front page.
+Styles are in `css/drawing.css` (loaded after `site.css`). `js/draw-core.js` is shared by all but Weigh the line. `js/draw-boxes.js` makes plan, section, elevation and 3D views from one box model. `js/draw-map.js` holds the Gleniff ground, averaged from `data/dem.json` to a 4 m grid, with contours, river, stream, road, ruins and trees; each game has its own script, `js/draw-<name>.js`. Points are kept in the student's browser (`localStorage`, `gleniff-draw-<name>`) and shown on the front page.
 
-The switches are in `access.json` under "Drawing toolkit": item `drawing` (the front page and its "Drawing" menu link) and one item for each game. Switching `drawing` off hides all five.
+The switches are in `access.json` under "Drawing toolkit": item `drawing` (the front page and its "Drawing" menu link) and one item for each game. Switching `drawing` off hides them all.
 
 **To remove it completely:** delete `drawing.html`, the `draw-*.html` files, `css/drawing.css` and the `js/draw-*.js` files, delete the `drawing` and `draw-*` items from `access.json` (also from the `open` lists of any stages), and delete the Drawing toolkit card in `index.html`. Nothing else on the site refers to it.
 
